@@ -1,0 +1,16 @@
+# Arquivos temporários do Python
+__pycache__/
+*.py[cod]
+
+# Ambientes virtuais
+venv/
+.venv/
+
+# Banco de dados local
+banco.db
+
+# Arquivo de testes auxiliares
+teste_update.py
+
+# Arquivos de ambiente
+.env
