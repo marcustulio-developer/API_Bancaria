@@ -126,5 +126,3 @@ def excluir_usuario(id: int, conexao = Depends(obter_conexao)):
     excluir_usuario_db(conexao, id)
 
     return
-# Nossa próxima etapa será aprofundar a organização dos 
-# schemas e as responsabilidades de cada modelo.
