@@ -1,4 +1,5 @@
 from pydantic import BaseModel, Field
+# Definição dos modelos de dados da API
 
 class Usuario(BaseModel):
     nome: str = Field(min_length=2)
