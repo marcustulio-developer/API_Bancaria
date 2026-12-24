@@ -13,6 +13,7 @@ from banco import(
 
 from conexao import obter_conexao
 
+# Rotas responsáveis pelo gerenciamento dos usuários
 router = APIRouter(prefix="/usuarios")
 
 @router.get("/", response_model=ListaUsuariosResposta)
