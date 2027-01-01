@@ -8,6 +8,7 @@ venv/
 
 # Banco de dados local
 banco.db
+banco_backup.db
 
 # Arquivo de testes auxiliares
 teste_update.py

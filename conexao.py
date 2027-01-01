@@ -1,6 +1,5 @@
 import sqlite3
 
-# Gerenciamento das conexões com o banco de dados
 def obter_conexao():
 
     conexao = sqlite3.connect(
