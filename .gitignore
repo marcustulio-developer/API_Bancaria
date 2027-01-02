@@ -15,3 +15,6 @@ teste_update.py
 
 # Arquivos de ambiente
 .env
+
+# Configurações locais do VS Code
+.vscode/
